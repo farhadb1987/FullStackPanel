@@ -1,6 +1,7 @@
 
 import Header from "./components/Header";
 import Sidebar from "./components/Sidebar";
+import Main from "./components/Main";
 
 function App() {
   return (
@@ -9,16 +10,7 @@ function App() {
 
       <div className="flex flex-1">
         <Sidebar />
-
-        <main className="flex-1 p-6">
-          <h2 className="text-2xl font-bold">
-            داشبورد
-          </h2>
-
-          <p className="mt-4 text-gray-600">
-            به پنل مدیریت خوش آمدید.
-          </p>
-        </main>
+        <Main />
       </div>
     </div>
   );
